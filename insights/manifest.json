@@ -1,5 +1,29 @@
 [
   {
+    "slug": "elsewhere",
+    "title": "Elsewhere",
+    "description": "What bubble-chamber photographs, imaginary practice runs, and AI image generators teach us about making a hard job easier by changing where the work happens.",
+    "date": "2026-12",
+    "topics": [
+      "foundations",
+      "deep learning",
+      "generative ai"
+    ],
+    "referenced_events": [
+      "the-hough-transform",
+      "variational-autoencoder",
+      "stylegan",
+      "world-models",
+      "dreamerv1",
+      "latent-diffusion",
+      "stable-diffusion",
+      "diffusion-transformers",
+      "chain-of-thought",
+      "coconut",
+      "recursive-language-models"
+    ]
+  },
+  {
     "slug": "still",
     "title": "Still",
     "description": "AI winters interrupted grand ambitions. Some of the useful work survived in a less conspicuous form: ordinary software.",

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elsewhere — Insights — mvfm.digital</title>
+    <meta name="description" content="What bubble-chamber photographs, imaginary practice runs, and AI image generators teach us about making a hard job easier by changing where the work happens." />
+    <meta name="author" content="Marcus Vinicius Freitas Margarites" />
+    <link rel="canonical" href="https://mvfm.digital/insights/elsewhere" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://mvfm.digital/insights/elsewhere" />
+    <meta property="og:title" content="Elsewhere — Insights — mvfm.digital" />
+    <meta property="og:description" content="What bubble-chamber photographs, imaginary practice runs, and AI image generators teach us about making a hard job easier by changing where the work happens." />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Elsewhere — Insights — mvfm.digital" />
+    <meta name="twitter:description" content="What bubble-chamber photographs, imaginary practice runs, and AI image generators teach us about making a hard job easier by changing where the work happens." />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Elsewhere",
+      "description": "What bubble-chamber photographs, imaginary practice runs, and AI image generators teach us about making a hard job easier by changing where the work happens.",
+      "url": "https://mvfm.digital/insights/elsewhere",
+      "datePublished": "2026-12",
+      "author": {
+        "@type": "Person",
+        "name": "Marcus Vinicius Freitas Margarites",
+        "url": "https://mvfm.digital"
+      }
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Start Single Page Apps for GitHub Pages -->
+    <script type="text/javascript">
+        (function (l) {
+            if (l.search[1] === 'p' && l.search[2] === '=') {
+                var decoded = l.search.slice(1).split('&').map(function (s) {
+                    return s.replace(/~and~/g, '&')
+                }).filter(function (s) {
+                    return s.slice(0, 2) === 'p='
+                })[0];
+                if (decoded !== undefined) {
+                    window.history.replaceState(null, null,
+                        l.pathname.slice(0, (l.pathname.slice(-1) === '/' ? -1 : undefined)) + decoded.slice(2) +
+                        l.hash
+                    );
+                }
+            }
+        }(window.location))
+    </script>
+    <!-- End Single Page Apps for GitHub Pages -->
+</head>
+
+<body>
+    <div class="app">
+        <div id="topBar">
+            <header>
+                <h1 class="brand"></h1>
+            </header>
+            <nav>
+                <div class="menu"></div>
+            </nav>
+        </div>
+        <main>
+            <canvas id="golCanvas" aria-hidden="true"></canvas>
+            <section id="contentPanel" class="panel" aria-live="polite" aria-atomic="true"></section>
+            <aside id="statsPanel" aria-live="polite" aria-atomic="true">
+                <div class="row"><span class="label">GEN</span>
+                    <div class="digits" id="genDigits"></div>
+                </div>
+                <div class="row"><span class="label">ALIVE</span>
+                    <div class="digits" id="aliveDigits"></div>
+                </div>
+                <div class="row"><span class="label">TOTAL</span>
+                    <div class="digits" id="totalDigits"></div>
+                </div>
+                <div class="row"><span class="label">OCC%</span>
+                    <div class="digits" id="occDigits"></div><span class="percent">%</span>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Article content -->
+    <template id="tpl-feature">
+        <article class="insight-article insight-article--elsewhere">
+            <header class="insight-article-header">
+                <h1>Elsewhere</h1>
+                <p class="insight-article-meta">December 2026</p>
+            </header>
+
+            <div class="insight-article-body">
+
+                <p class="insight-standfirst">A bubble chamber catches a charged particle in the act of going somewhere. For an instant, a trail of tiny bubbles marks its path. Take a photograph and you have evidence. Take enough photographs and you have a second experiment, this time in how long a physicist can stare at dots.</p>
+
+                <figure class="insight-hero-image">
+                    <img src="/img/insights/elsewhere-tracks.png" alt="Illustration of a curled bubble-chamber photograph beside a card on which several straight lines meet at one point." loading="eager">
+                    <figcaption>The evidence stays in the photograph. The search moves elsewhere.</figcaption>
+                </figure>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">I</span>
+                    The Picture Was the Wrong Place to Search
+                </h2>
+
+                <aside class="insight-callout">The particles had done their part. Finding the tracks was somebody else's problem.</aside>
+                <div class="insight-text">
+                    <h3>Let the Dots Vote</h3>
+                    <p>Suppose you're looking for a slanted track in a photograph. You could lay a ruler over the picture at every plausible angle and position, counting the dots it passes through. A computer can do the equivalent without complaining. It still has to try a lot of lines.</p>
+                    <p><a href="/ai#event-the-hough-transform">Paul Hough</a> turned the search around. Start with one dot and imagine all the ways a straight line could pass through it. For each candidate, mark its tilt and where it crosses the vertical axis on a separate graph. The marks for that one dot form a line of their own. Do it again for the other dots. If several dots lie on the same track in the photograph, their lines meet on the graph. That meeting point tells you which track they voted for.</p>
+                    <p>Even a broken trail can get enough votes. Hough's patent, filed in 1960 and granted in 1962, describes a system with a camera and an oscilloscope. The part that outlasted the apparatus was the trick of making scattered evidence pile up in one place.</p>
+                    <h3>A Timetable Is Also a Map</h3>
+                    <p>A street map and a train timetable describe the same city for different jobs. One helps you find the station. The other tells you whether you can still make the 8:14. A beautifully drawn map can leave you with ample time to admire it on the platform.</p>
+                    <p>That's what a <em>representation</em> does. It arranges information so some questions are easier to answer. Hough could choose his graph because he knew what counted as evidence for a line. The harder question comes when you need the machine to work out what to keep.</p>
+                </div>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">II</span>
+                    Learning Where to Work
+                </h2>
+
+                <div class="insight-text">
+                    <h3>Somewhere to Make a Face</h3>
+                    <p>An autoencoder learns a round trip. One part turns a picture into a code. Another tries to rebuild the picture from that code. Give the system a small enough code and it has to get selective. Rebuilding the picture is how it finds out whether it kept enough.</p>
+                    <p>The <a href="/ai#event-variational-autoencoder">variational autoencoder</a>, introduced in 2013, teaches the first part to say which codes are more likely for each example. Training encourages those probabilities to stay close to a shared distribution. That gives you a recipe for making something new. Draw a fresh code from the shared distribution and ask the decoder to turn it into a picture. The collection of possible codes is what's called a <em>latent space</em>.</p>
+                    <p>Five years later, <a href="/ai#event-stylegan">StyleGAN</a> made learned controls visible. Its researchers showed they could borrow the pose from one generated portrait and finer details from another by mixing the codes at different stages. Nobody had to draw an axis for noses. The website <em>This Person Does Not Exist</em> soon made a pastime of refreshing the page for another plausible stranger. Plenty of faces. Zero people available for a follow-up interview.</p>
+                    <h3>Somewhere to Practice</h3>
+                    <p>In 2018, researchers showed that an agent could learn to dodge fireballs in a video game by practicing inside a version of the game it had learned from earlier play. They called that internal simulator a <a href="/ai#event-world-models">world model</a>. <a href="/ai#event-dreamerv1">Dreamer</a> developed the idea across a wider set of simulated control tasks. It gathered experience in the simulator, learned to predict what would happen after different actions, and used those predictions to practice.</p>
+                    <p>One task involved swinging a ball into a cup. A beautiful picture of the ball halfway up tells you less than knowing whether it's headed toward the cup or away from it. The agent needs a version of the scene that helps it decide when to move. The ball can have whatever texture it likes.</p>
+                    <h3>Somewhere Cheaper to Make a Picture</h3>
+                    <p>An image diffusion model starts with noise and repeatedly nudges it toward a picture. Each pass costs computing time, and there are a lot of passes. <a href="/ai#event-latent-diffusion">Latent diffusion</a> does the repeated work on a compact image code. The decoder turns the result into pixels at the end.</p>
+                    <p>The paper appeared in 2021. The connection to variational autoencoders is the decoder. Give the expensive part a smaller representation to work with and save the full-size picture for the end. That design became the basis of <a href="/ai#event-stable-diffusion">Stable Diffusion</a>.</p>
+                </div>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">III</span>
+                    Better for Which Job?
+                </h2>
+
+                <aside class="insight-callout">A timetable does not improve every time somebody deletes a station.</aside>
+                <div class="insight-text">
+                    <h3>When the Code Gets Bigger</h3>
+                    <p>The savings from latent diffusion make it tempting to think the whole trick is to squeeze the picture as far as it will go. In 2025, researchers gave <a href="/ai#event-diffusion-transformers">diffusion transformers</a> larger image codes built with visual encoders that had already learned to capture features of pictures. With changes to the generator, the team reported faster training progress and strong image quality on the ImageNet benchmark. <a href="https://arxiv.org/abs/2510.11690">Diffusion Transformers with Representation Autoencoders</a></p>
+                    <p>Even a larger code can come up short on a particular detail. A 2026 study found that some of these encoders captured what was in an image while losing color and texture needed to recreate it. The researchers added some of that missing information back and trained the decoder to cope when a generated code was slightly off. <a href="https://arxiv.org/abs/2602.08620">Improving Reconstruction of Representation Autoencoder</a></p>
+                    <p>A system that can identify a sofa has done a useful job. Ask it to reproduce the exact shade of green and you've given it a different one. Ask anyone who has tried to match paint from memory.</p>
+                </div>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">IV</span>
+                    Must the Work Become Words?
+                </h2>
+
+                <div class="insight-text">
+                    <h3>Reasoning Before the Sentence</h3>
+                    <p>In <a href="/ai#event-chain-of-thought">chain-of-thought prompting</a>, a language model produces written steps before its answer. Each step becomes part of what the model reads to produce the next one. It's the machine equivalent of getting a bit more room on the exam paper.</p>
+                    <p>In 2024, researchers tried giving the model a different kind of scratch paper. Their method, <a href="/ai#event-coconut">Coconut</a>, takes the model's internal numbers at the point where it would normally predict the next bit of text and feeds those numbers back in directly. The model can repeat that move before returning to text for the answer. It performed better than the paper's written-step baseline on a logic benchmark where finding a solution meant exploring several possible routes.</p>
+                    <h3>Leave It on the Desk</h3>
+                    <p><a href="/ai#event-recursive-language-models">Recursive Language Models</a> change what the model has to hold in front of it. A long document sits in a separate programming environment. The model can use code to inspect parts of it and make smaller calls to a language model for particular chunks. In some of the paper's tests, this let the system handle material far longer than the underlying model could take in at once.</p>
+                    <p>Imagine looking up the clauses that mention repairs in a stack of leases. You can search for relevant pages and reopen the lease whenever you need to check a date. A researcher is allowed to reopen a folder. It would be a peculiar efficiency measure to forbid it.</p>
+                    <p>The useful question is what the next step needs. A track search needs the places where the dots agree. A practice run needs to know which way the ball is moving. A decoder needs the green of the sofa. A long-document search may need the exact wording on page 84.</p>
+                    <p>The photograph is still on the table. The search just stopped happening there.</p>
+                </div>
+
+                <hr class="insight-separator">
+                <p class="insight-cta"><em>From particle tracks to reasoning beyond words, <a href="/ai?q=insights=elsewhere">explore the moments when AI moved the work elsewhere</a>.</em></p>
+
+            </div>
+        </article>
+    </template>
+
+    <script>window.__FEATURE_SLUG__ = 'elsewhere';</script>
+    <script type="module" src="/js/main.js"></script>
+
+    <!-- Fallback content for crawlers that don't execute JavaScript -->
+    <noscript>
+        <style>.app { display: none; }</style>
+        <main>
+            <nav>
+                <a href="https://mvfm.digital/">Home</a> |
+                <a href="https://mvfm.digital/resume">Resume</a> |
+                <a href="https://mvfm.digital/contact">Contact</a> |
+                <a href="https://mvfm.digital/ai">AI Timeline</a> |
+                <a href="https://mvfm.digital/insights/">Insights</a>
+            </nav>
+            <article>
+                <h1>Elsewhere</h1>
+                <p>What bubble-chamber photographs, imaginary practice runs, and AI image generators teach us about making a hard job easier by changing where the work happens.</p>
+                <p>By Marcus Vinicius Freitas Margarites — December 2026</p>
+                <h2>I — The Picture Was the Wrong Place to Search</h2>
+                <p>Paul Hough made particle tracks easier to find by letting each dot vote for possible lines in a separate graph.</p>
+                <h2>II — Learning Where to Work</h2>
+                <p>Autoencoders, world models, and latent diffusion make different jobs easier by giving machines a learned representation in which to work.</p>
+                <h2>III — Better for Which Job?</h2>
+                <p>Larger image codes can improve diffusion models. Reconstructing a picture still depends on retaining details such as color and texture.</p>
+                <h2>IV — Must the Work Become Words?</h2>
+                <p>Coconut lets a language model reuse its internal states during reasoning. Recursive Language Models can inspect a long document in a separate programming environment.</p>
+            </article>
+        </main>
+    </noscript>
+</body>
+
+</html>
