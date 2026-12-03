@@ -153,9 +153,9 @@
 
                 <aside class="insight-callout">A timetable does not improve every time somebody deletes a station.</aside>
                 <div class="insight-text">
-                    <h3>When the Code Gets Bigger</h3>
-                    <p>The savings from latent diffusion make it tempting to think the whole trick is to squeeze the picture as far as it will go. In 2025, researchers gave <a href="/ai#event-diffusion-transformers">diffusion transformers</a> larger image codes built with visual encoders that had already learned to capture features of pictures. With changes to the generator, the team reported faster training progress and strong image quality on the ImageNet benchmark. <a href="https://arxiv.org/abs/2510.11690">Diffusion Transformers with Representation Autoencoders</a></p>
-                    <p>Even a larger code can come up short on a particular detail. A 2026 study found that some of these encoders captured what was in an image while losing color and texture needed to recreate it. The researchers added some of that missing information back and trained the decoder to cope when a generated code was slightly off. <a href="https://arxiv.org/abs/2602.08620">Improving Reconstruction of Representation Autoencoder</a></p>
+                    <h3>What Does the Code Need to Keep?</h3>
+                    <p>The savings from latent diffusion make it tempting to think the whole trick is to squeeze the picture as far as it will go. <a href="/ai#event-diffusion-transformers">Diffusion transformers</a> changed how the denoising happened. They gave the model a grid of patches from the image code to work with. That still leaves a choice about what information the code should carry.</p>
+                    <p>An image search can work with clues to what is in a photo. Rebuilding the photo asks more of the code. It needs to carry details such as color and texture that a search can happily discard. Giving the code more room still leaves the encoder to learn which details to keep.</p>
                     <p>A system that can identify a sofa has done a useful job. Ask it to reproduce the exact shade of green and you've given it a different one. Ask anyone who has tried to match paint from memory.</p>
                 </div>
 
