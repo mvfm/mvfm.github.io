@@ -1,5 +1,33 @@
 [
   {
+    "slug": "trust",
+    "title": "Trust",
+    "description": "Sam Altman, Elon Musk and Dario Amodei once worked together at OpenAI, then found themselves competing to build the technology they feared Google might control.",
+    "date": "2027-01",
+    "topics": [
+      "industry",
+      "ai safety"
+    ],
+    "referenced_events": [
+      "times-person-amodei",
+      "deepmind",
+      "google-brain-begins",
+      "openai",
+      "microsoft-backs-openai",
+      "scaling-laws",
+      "gpt-3",
+      "anthropic",
+      "chatgpt-goes-mainstream",
+      "claude",
+      "xai-and-grok",
+      "openai-crisis",
+      "musk-v-openai-dismissed",
+      "rivals-agree-to-pace-ai",
+      "claude-opus-55",
+      "gemini-4-argon"
+    ]
+  },
+  {
     "slug": "elsewhere",
     "title": "Elsewhere",
     "description": "What bubble-chamber photographs, imaginary practice runs, and AI image generators teach us about making a hard job easier by changing where the work happens.",

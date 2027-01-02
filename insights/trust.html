@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trust — Insights — mvfm.digital</title>
+    <meta name="description" content="Sam Altman, Elon Musk and Dario Amodei once worked together at OpenAI, then found themselves competing to build the technology they feared Google might control." />
+    <meta name="author" content="Marcus Vinicius Freitas Margarites" />
+    <link rel="canonical" href="https://mvfm.digital/insights/trust" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://mvfm.digital/insights/trust" />
+    <meta property="og:title" content="Trust — Insights — mvfm.digital" />
+    <meta property="og:description" content="Sam Altman, Elon Musk and Dario Amodei once worked together at OpenAI, then found themselves competing to build the technology they feared Google might control." />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Trust — Insights — mvfm.digital" />
+    <meta name="twitter:description" content="Sam Altman, Elon Musk and Dario Amodei once worked together at OpenAI, then found themselves competing to build the technology they feared Google might control." />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Trust",
+      "description": "Sam Altman, Elon Musk and Dario Amodei once worked together at OpenAI, then found themselves competing to build the technology they feared Google might control.",
+      "url": "https://mvfm.digital/insights/trust",
+      "datePublished": "2027-01",
+      "author": {
+        "@type": "Person",
+        "name": "Marcus Vinicius Freitas Margarites",
+        "url": "https://mvfm.digital"
+      }
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="/style.css">
+
+    <!-- Start Single Page Apps for GitHub Pages -->
+    <script type="text/javascript">
+        (function (l) {
+            if (l.search[1] === 'p' && l.search[2] === '=') {
+                var decoded = l.search.slice(1).split('&').map(function (s) {
+                    return s.replace(/~and~/g, '&')
+                }).filter(function (s) {
+                    return s.slice(0, 2) === 'p='
+                })[0];
+                if (decoded !== undefined) {
+                    window.history.replaceState(null, null,
+                        l.pathname.slice(0, (l.pathname.slice(-1) === '/' ? -1 : undefined)) + decoded.slice(2) +
+                        l.hash
+                    );
+                }
+            }
+        }(window.location))
+    </script>
+    <!-- End Single Page Apps for GitHub Pages -->
+</head>
+
+<body>
+    <div class="app">
+        <div id="topBar">
+            <header>
+                <h1 class="brand"></h1>
+            </header>
+            <nav>
+                <div class="menu"></div>
+            </nav>
+        </div>
+        <main>
+            <canvas id="golCanvas" aria-hidden="true"></canvas>
+            <section id="contentPanel" class="panel" aria-live="polite" aria-atomic="true"></section>
+            <aside id="statsPanel" aria-live="polite" aria-atomic="true">
+                <div class="row"><span class="label">GEN</span>
+                    <div class="digits" id="genDigits"></div>
+                </div>
+                <div class="row"><span class="label">ALIVE</span>
+                    <div class="digits" id="aliveDigits"></div>
+                </div>
+                <div class="row"><span class="label">TOTAL</span>
+                    <div class="digits" id="totalDigits"></div>
+                </div>
+                <div class="row"><span class="label">OCC%</span>
+                    <div class="digits" id="occDigits"></div><span class="percent">%</span>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Article content -->
+    <template id="tpl-feature">
+        <article class="insight-article">
+            <header class="insight-article-header">
+                <h1>Trust</h1>
+                <p class="insight-article-meta">January 2027</p>
+            </header>
+
+            <div class="insight-article-body">
+
+                <p class="insight-standfirst">In the summer of 2015, Sam Altman, Elon Musk and Dario Amodei sit down to dinner in Silicon Valley to discuss what to do about Google.</p>
+
+                <figure class="insight-hero-image">
+                    <img src="/img/insights/trust-dinner.png" alt="Seen from above, two of three leather chairs are pulled away from a round walnut table. The third remains close to its empty plate." loading="eager" style="max-height: none">
+                    <figcaption>Separate cheques, eventually.</figcaption>
+                </figure>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">I</span>
+                    The Rosewood
+                </h2>
+
+                <aside class="insight-callout">How many of the people at dinner would you trust with the future of the species?</aside>
+                <div class="insight-text">
+                    <p>There are about a dozen people in a private dining room at the Rosewood, on Sand Hill Road. <strong>Sam Altman</strong>, who runs the startup accelerator Y Combinator, has organised the evening. <strong>Elon Musk</strong>, who runs Tesla and SpaceX, is the guest of honour. <strong>Dario Amodei</strong>, who works on speech recognition at Baidu, is wondering what on earth all these famous people want with him.</p>
+                    <p>At least that's how Dario remembers it when <a href="/ai#event-times-person-amodei"><em>TIME</em> brings him back to the Rosewood</a> eleven years later. Another guest remembers Dario making a speech and appearing to be the most self-assured person in the room.</p>
+                    <p>What Sam and Elon want is an alternative to Google. The company already employs a fair proportion of the people you'd want to invite to a dinner about the future of artificial intelligence. The previous year it bought <a href="/ai#event-deepmind">DeepMind</a>, a London research lab with the modest ambition of solving intelligence. It also has the money and the computers to let them have a proper go at it.</p>
+                    <p>Suppose they succeed. How comfortable does everybody feel about leaving the subsequent arrangements to Google?</p>
+                    <p>Sam and Elon propose a research lab of their own, a nonprofit with an obligation to humanity at large. Dario thinks they're worrying rather too much about Google. He's rather more concerned about the gentlemen at dinner.</p>
+                    <p>He takes a job at <a href="/ai#event-google-brain-begins">Google Brain</a>.</p>
+                    <h3>A Small Fraction</h3>
+                    <p>The recruiting goes rather better elsewhere. In December, <a href="/ai#event-openai">OpenAI announces itself</a> with Ilya Sutskever as research director, Greg Brockman as chief technology officer and Sam and Elon as co-chairs.</p>
+                    <p>There's been some discussion about how much money to announce. Sam and Greg have in mind a hundred million dollars. Elon feels this will make them sound hopeless. He suggests a billion and offers to make up the difference if the other donors fall short.</p>
+                    <p>The announcement duly records a billion dollars in pledges. In the same sentence, the founders explain that they expect to spend only a tiny fraction of it over the next few years.</p>
+                    <p>By the middle of 2016, Dario has had a chance to see who else said yes. He leaves Google to join OpenAI and lead its safety team.</p>
+                    <p>For a little while, all three men work on the same side of the Google problem.</p>
+                </div>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">II</span>
+                    Elon Leaves
+                </h2>
+
+                <aside class="insight-callout">Elon has offered to make up the difference. The difference is getting rather large.</aside>
+                <div class="insight-text">
+                    <h3>The Implications of Success</h3>
+                    <p>By 2017 the founders are trying to calculate how much computing power they'll need if the research goes well. The answer, expressed in dollars, appears to run into the billions <em>per year</em>.</p>
+                    <p>Elon and his colleagues start discussing a business that could raise money from investors. In OpenAI's account of the negotiations, Elon wants a majority stake, control of the initial board and the job of chief executive.</p>
+                    <p>At 2:08 on the afternoon of September 20, Greg and Ilya send an extraordinary email to both their co-chairs. OpenAI will eventually publish the correspondence in the course of a lawsuit.</p>
+                    <p>Greg and Ilya have been thinking about what happens if they actually manage to build artificial general intelligence, a machine capable of doing much of the intellectual work a human can do. They've been so preoccupied with getting the company financed that they've rather neglected to consider who would own the machine.</p>
+                    <p>Elon, they point out, is worried about the power that might one day be exercised by the man running DeepMind. Under the proposed arrangements, they would have an excellent reason to feel much the same way about Elon himself.</p>
+                    <p>They give Sam considerable credit for standing up to him.</p>
+                    <p>Then it's Sam's turn.</p>
+                    <p>They've had trouble trusting his judgement, they explain, because <em>“we don’t understand your cost function.”</em></p>
+                    <p>A cost function is the quantity a learning algorithm tries to minimise. Greg and Ilya can tell you, to several decimal places, how well a computer is doing at a task. They're having some difficulty establishing what Sam is trying to accomplish.</p>
+                    <p>At 2:17, Elon replies. He'd like them to commit to the nonprofit or go off and start a business of their own. His email ends with <em>“Discussions are over.”</em></p>
+                    <p>Also at 2:17, Sam replies.</p>
+                    <p><em>“I remain enthusiastic about the non-profit structure!”</em></p>
+                    <h3>A Car Company</h3>
+                    <p>Discussions resume.</p>
+                    <p>By early 2018 Elon has another solution. Attach OpenAI to Tesla. Here, at least, is a company that can raise enormous sums of money and has a perfectly good use for a computer that can tell a pedestrian from a postbox.</p>
+                    <p>The others decline. In February 2018 Elon leaves the board. The public announcement explains that Tesla's increasing interest in AI could create a conflict of interest. Tesla has already hired away one of OpenAI's founding researchers.</p>
+                    <p>Sam still has to find the money.</p>
+                </div>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">III</span>
+                    Dario Leaves
+                </h2>
+
+                <aside class="insight-callout">Sam is rather good at finding investors. OpenAI has been designed to do without them.</aside>
+                <div class="insight-text">
+                    <h3>Sam Stays</h3>
+                    <p>On December 17, 2018, Sam sends Elon a progress report. There are plans to teach a robotic hand tricks with a pen. The language research is coming along nicely and Sam hopes to have a decent chatbot the following year. Towards the end, almost as an afterthought, he mentions a deal he's working on to move some of OpenAI's computing to Microsoft.</p>
+                    <p>From Google.</p>
+                    <p>Nine days later Elon writes again. Sam needs to raise billions a year, immediately.</p>
+                    <p>The better the research goes, the worse Sam's predicament gets. Every promising result gives the lab a reason to buy a great many more computers. It gives the donor who paid for the last lot the satisfaction of having been right.</p>
+                    <p>They've tried raising the money through donations, Sam later tells Lex Fridman, and come up short. What they need, he decides, is <em>“some of the benefits of capitalism, but not too much.”</em></p>
+                    <p>In March 2019 OpenAI announces a business whose investors can earn a return up to an agreed limit. The nonprofit keeps control. Sam becomes CEO. In July, <a href="/ai#event-microsoft-backs-openai">Microsoft announces a billion-dollar investment</a>.</p>
+                    <p>Three and a half years after the first announcement, Sam has a billion dollars in commitments again. This time the people supplying the money would quite like to get it back.</p>
+                    <p>Fortunately, Dario is about to give them an unusually good reason to believe they might.</p>
+                    <h3>The Graph</h3>
+                    <p>In early 2020, Dario and his colleagues publish a set of <a href="/ai#event-scaling-laws">scaling laws</a> for language models. Over the range of experiments they've run, the errors a model makes in predicting text fall in remarkably regular patterns as the researchers vary the size of the model, the amount of text and the computing power available to learn from it.</p>
+                    <p>Imagine trying to persuade somebody to pay for a much bigger computer. Now imagine being able to put a finger on a graph and show them roughly what they'll get for it.</p>
+                    <p>In May the team <a href="/ai#event-gpt-3">introduces GPT-3</a>. Give it a few English sentences with their French translations, then another sentence in English, and it can often supply the French. Change the examples and the same model will correct your grammar or answer questions about a passage of prose.</p>
+                    <p>The man who came to OpenAI to worry about the dangers of building more powerful AI has helped establish an exceptionally persuasive case for building more powerful AI.</p>
+                    <p>Sam would very much like to keep him.</p>
+                </div>
+
+                <aside class="insight-callout">By most measures, 2020 is an excellent year to be in charge of research at OpenAI.</aside>
+                <div class="insight-text">
+                    <h3>The House Call</h3>
+                    <p>There have been difficulties. As Keach Hagey and Berber Jin recount in <em>The Wall Street Journal</em>, Dario was appalled by the way OpenAI handled a round of layoffs in 2017. The laboratory founded to benefit all of humanity was having considerable difficulty with its first sixty people.</p>
+                    <p>Early the following year, Sam and Dario agreed that the layoffs had cost Greg and Ilya the confidence of the staff. Dario agreed to stay on Sam's assurance that neither would be in charge.</p>
+                    <p>Then Greg mentioned that Sam had told him and Ilya they could fire Sam.</p>
+                    <p>Early in 2020, Sam calls Dario and his sister Daniela, another OpenAI executive, into a conference room and accuses them of encouraging colleagues to complain about him to the board. They deny it. Sam names the executive he heard it from.</p>
+                    <p>Daniela calls her in.</p>
+                    <p>The woman has no idea what Sam is talking about. According to the <em>Journal</em>, Sam then denies having said it.</p>
+                    <p>Late that year Sam goes to Dario's house to ask him to stay. Dario wants to report directly to the board.</p>
+                    <p>There's a certain economy to the proposal. It would allow the two men to go on working together while eliminating the need for either of them to tell the board what the other one said.</p>
+                    <p>Dario ends up leaving with Daniela and a group of colleagues anyway. When Bloomberg's Emily Chang asks him years later what they disagreed about, Dario acknowledges the differences over safety. Those alone, he says, wouldn't have been enough to make him leave.</p>
+                    <p><em>“Why argue with someone when you don't have the same vision and you don't trust them?”</em></p>
+                </div>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">IV</span>
+                    Everybody Comes Back
+                </h2>
+
+                <aside class="insight-callout">How many people do you need for a research preview?</aside>
+                <div class="insight-text">
+                    <h3>The Chatbots</h3>
+                    <p>In 2021, <a href="/ai#event-anthropic">Dario and Daniela start Anthropic</a>. Dario becomes chief executive. The new company wants to understand how to make powerful AI systems reliable and how to get them to do what people intend. For experimental purposes it will need some powerful AI systems.</p>
+                    <p>Fortunately, several of the people who know how to build them have recently become available.</p>
+                    <p>By late 2022 the two companies have a decision to make. Each has a language model capable of holding a conversation. Whom should it be allowed to talk to?</p>
+                    <p>Sam has had a preview of his own. As he recalls in an essay called <em>Reflections</em>, OpenAI has given software developers a place to try out its models. The developers appear to be enjoying themselves immensely just chatting to the thing.</p>
+                    <p>There's a serious argument behind Sam's enthusiasm for letting the rest of us have a go. Suppose you keep improving the technology in private until you're satisfied that it's safe. On the day you finally let it out, the most powerful system you've ever built gets its first encounter with the general public.</p>
+                    <p>The general public, for its part, has had precisely as much practice.</p>
+                    <p>Sam would like both parties to acquire a little experience while the stakes are still relatively low. On November 30, <a href="/ai#event-chatgpt-goes-mainstream">OpenAI releases ChatGPT</a> as a free research preview.</p>
+                    <p>Five days later Sam reports that a million people have signed up.</p>
+                    <p>Sam is finding out what happens when you release a chatbot. Dario is finding out what happens when you don't.</p>
+                    <p>As Dario later explains to <em>TIME</em>, Anthropic has been holding back. Now that anybody with an internet connection can have a conversation with OpenAI's model, he sees little point in continuing to keep his own under wraps. In March 2023 <a href="/ai#event-claude">Anthropic introduces Claude</a>.</p>
+                    <p>Elon, meanwhile, has watched Microsoft acquire an exclusive licence to GPT-3. He'll later testify that he lost faith in Sam in late 2022, when he learned that Microsoft was preparing to invest another ten billion dollars.</p>
+                    <p>In July 2023 he <a href="/ai#event-xai-and-grok">introduces xAI</a>. Elon has a theory about how to make AI safe. Give it an insatiable curiosity about the universe and it ought to want to keep us around, on the reasonable grounds that a universe with human beings in it is more interesting than one without.</p>
+                    <p>The company's ambition is to understand the universe. Its first product is a chatbot.</p>
+                    <h3>A Vacancy</h3>
+                    <p>On November 17, <a href="/ai#event-openai-crisis">OpenAI's board fires Sam</a>. The directors say he hasn't been consistently candid with them. According to Reuters, citing two people briefed on the discussions, they approach Dario about taking his job. They also sound him out about merging Anthropic with OpenAI.</p>
+                    <p>Three years after Sam went to the house, the directors are exploring the possibility of letting Dario come back, report directly to the board and bring his entire company with him.</p>
+                    <p>He declines. Sam comes back instead.</p>
+                    <p>In <em>Reflections</em>, Sam remembers taking the call that cost him his job in a Las Vegas hotel room. He describes what happened as a failure of governance by well-meaning people. He includes himself.</p>
+                    <p>In 2024 Elon sues, alleging that Sam and Greg have betrayed the charitable purpose for which he helped finance OpenAI. At trial he explains that he was quite prepared to have a business support the nonprofit. His objection was to the business taking over. In May 2026 <a href="/ai#event-musk-v-openai-dismissed">the judge accepts a jury's finding that he waited too long to sue</a>. The question of who broke faith with whom survives the trial.</p>
+                </div>
+
+                <span class="insight-chapter-spacer"></span>
+                <h2 class="insight-chapter">
+                    <span class="insight-chapter-num">V</span>
+                    The Race
+                </h2>
+
+                <aside class="insight-callout">“Everyone wants to save the world. They just disagree on how.” — Maximus, <em>Fallout</em> (2024)</aside>
+                <div class="insight-text">
+                    <p>In <em>Fallout</em>, Maximus offers this explanation at the edge of an enormous crater where a city used to be.</p>
+                    <p>In fairness to Elon, Sam and Dario, they agree on rather a lot of the <em>how</em>.</p>
+                    <p>Faced with the prospect of somebody building a machine more intelligent than we are, all three have settled on much the same precaution.</p>
+                    <p>Build it themselves.</p>
+                    <p>On September 12, 2026, Dario asks the leading labs to slow down. <a href="/ai#event-rivals-agree-to-pace-ai">Sam agrees. So does Elon.</a></p>
+                    <p>Ten days later, <a href="/ai#event-claude-opus-55">Anthropic releases a new version of Claude</a>. OpenAI releases two models the same day.</p>
+                    <p>Suppose Dario waits six months. Has he bought the world six months or given Sam a six-month head start? That depends, among other things, on how long Sam thinks Elon is prepared to wait.</p>
+                    <p>Starting a laboratory of your own turns out to be a remarkably expensive way of arriving back at the question of how far you can trust the other two.</p>
+                    <p>In the summer of 2015, three men sat down to dinner to discuss what to do about a company called Google.</p>
+                    <p>Eleven years later, <a href="/ai#event-gemini-4-argon">Google is still building artificial intelligence</a>.</p>
+                    <p>So are all three of them.</p>
+                </div>
+
+                <hr class="insight-separator">
+                <p class="insight-cta"><em>From the dinner at the Rosewood to the day the rivals agreed to slow down, <a href="/ai?q=insights=trust">follow the making of the AI race</a>.</em></p>
+
+            </div>
+        </article>
+    </template>
+
+    <script>window.__FEATURE_SLUG__ = 'trust';</script>
+    <script type="module" src="/js/main.js"></script>
+
+    <!-- Fallback content for crawlers that don't execute JavaScript -->
+    <noscript>
+        <style>.app { display: none; }</style>
+        <main>
+            <nav>
+                <a href="https://mvfm.digital/">Home</a> |
+                <a href="https://mvfm.digital/resume">Resume</a> |
+                <a href="https://mvfm.digital/contact">Contact</a> |
+                <a href="https://mvfm.digital/ai">AI Timeline</a> |
+                <a href="https://mvfm.digital/insights/">Insights</a>
+            </nav>
+            <article>
+                <h1>Trust</h1>
+                <p>Sam Altman, Elon Musk and Dario Amodei once worked together at OpenAI, then found themselves competing to build the technology they feared Google might control.</p>
+                <p>By Marcus Vinicius Freitas Margarites — January 2027</p>
+                <h2>I — The Rosewood</h2>
+                <p>Sam Altman and Elon Musk invite researchers to dinner to discuss an alternative to Google. Dario Amodei joins Google first, then moves to OpenAI.</p>
+                <h2>II — Elon Leaves</h2>
+                <p>As the cost of computing rises, the founders disagree over who should control the lab. Elon Musk leaves the board after his colleagues reject a proposal to join forces with Tesla.</p>
+                <h2>III — Dario Leaves</h2>
+                <p>Sam Altman secures funding from Microsoft. Dario Amodei helps show what more computing power can buy, then leaves amid disagreements about safety and trust.</p>
+                <h2>IV — Everybody Comes Back</h2>
+                <p>Anthropic and xAI join OpenAI in releasing chatbots. When the OpenAI board fires Sam Altman, it approaches Dario Amodei about taking his place.</p>
+                <h2>V — The Race</h2>
+                <p>The three rivals agree to slow down. Each must decide how long he can afford to wait while the others keep building.</p>
+            </article>
+        </main>
+    </noscript>
+</body>
+
+</html>
